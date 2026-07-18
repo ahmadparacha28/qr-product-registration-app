@@ -24,8 +24,20 @@ To run the project:
 ### Dashboard
 ![Dashboard](assets/images/img_2.png)
 
+### Product Registration
+![Product Registration](assets/images/img_3.png)
+
+### Updated Dashboard
+![Updated Dashboard](assets/images/img_4.png)
+
 ### QR Scanner
 ![QR Scanner](assets/images/img_5.png)
+
+###  Scan Product
+![Scan Product](assets/images/img_6.png)
+
+###  Scan Product Detail
+![Scan Product Detail](assets/images/img_7.png)
 
 ### Profile
 ![Profile](assets/images/img_9.png)
