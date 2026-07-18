@@ -1,16 +1,31 @@
 # qr_basedregistrationapp
 
-A new Flutter project.
 
-## Getting Started
+This project uses Firebase.
 
-This project is a starting point for a Flutter application.
+To run the project:
+1. Create your own Firebase project.
+2. Download google-services.json.
+3. Place it in android/app/.
+4. Run flutter pub get.
+5. Run the app.
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+## App Screenshots
+
+### Splash Screen
+![Splash Screen](assets/images/img.png)
+
+### Login Screen
+![Login Screen](assets/images/img_1.png)
+
+### Dashboard
+![Dashboard](assets/images/img_2.png)
+
+### QR Scanner
+![QR Scanner](assets/images/img_5.png)
+
+### Profile
+![Profile](assets/images/img_9.png)
