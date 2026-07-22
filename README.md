@@ -10,25 +10,13 @@ To run the project:
 4. Run flutter pub get.
 5. Run the app.
 
-
-
-
 ## App Screenshots
 
 ### Splash Screen
 ![Splash Screen](assets/images/img.png)
 
-### Login Screen
-![Login Screen](assets/images/img_1.png)
-
-### Dashboard
-![Dashboard](assets/images/img_2.png)
-
 ### Product Registration
 ![Product Registration](assets/images/img_3.png)
-
-### Updated Dashboard
-![Updated Dashboard](assets/images/img_4.png)
 
 ### QR Scanner
 ![QR Scanner](assets/images/img_5.png)
@@ -39,5 +27,3 @@ To run the project:
 ###  Scan Product Detail
 ![Scan Product Detail](assets/images/img_7.png)
 
-### Profile
-![Profile](assets/images/img_9.png)
